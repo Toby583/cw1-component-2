@@ -53,9 +53,9 @@
     <Analyzer Include="C:\Users\Toby\Documents\GitHub\cw1-component-2\Library\PackageCache\com.unity.dt.app-ui@8606a9847e5b\Runtime\MVVM\SourceGenerators\netstandard2.0\MVVMSourceGenerators.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Interactable.cs" />
+    <Compile Include="Assets\Interaction\Movement.cs" />
+    <Compile Include="Assets\Interaction\Script\Interactable.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\Movement.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />

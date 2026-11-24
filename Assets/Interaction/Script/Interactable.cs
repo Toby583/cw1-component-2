@@ -32,11 +32,11 @@ public class Interactable : MonoBehaviour
         if(readyToInteract == true & Input.GetKey(KeyCode.E))
         {
             text.SetActive(false);
-            isMoving = true;
+            //isMoving = true;
         }
-        if(isMoving == true)
-        {
-            gameObject.transform.Translate(Vector3.up * Time.deltaTime * translateSpeed);
-        }
+        //if(isMoving == true)
+        //{
+            //gameObject.transform.Translate(Vector3.up * Time.deltaTime * translateSpeed);
+        //}
     }
 }
